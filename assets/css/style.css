@@ -13,6 +13,18 @@
     --ksc-shadow: 0 15px 45px rgba(0, 0, 0, .16);
     --ksc-transition: 300ms ease;
 }
+/* Prevent fixed header from covering page content */
+body {
+    padding-top: 72px;
+}
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
 
 html { scroll-behavior: smooth; }
 
